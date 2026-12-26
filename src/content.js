@@ -1,0 +1,105 @@
+export const partners = [
+  {
+    path: '/distributor',
+    variant: 'keys',
+    name: 'Distributors',
+    title: 'Put every EMI key to work.',
+    intro: 'Buy activation keys in bulk, assign them to stores and see where your network needs more capacity.',
+    summary: 'Procure activation keys in bulk, allocate store-level quotas, and track live device activations across your dealer network from one ledger.',
+    cta: 'Explore distributor tools',
+    heading: 'From a bulk purchase to the shop counter',
+    steps: [
+      ['Plan your key purchase', 'Use recent activations to estimate how many keys your stores will need. Keep a reserve for busy sales periods.'],
+      ['Allocate by outlet', 'Give each retailer a starting balance. Check the remaining quantity before allocating a fresh batch.'],
+      ['Review store activity', 'Compare keys issued with phones activated. When a store has a low balance, use its sales history to plan the next allocation.'],
+    ],
+    example: 'A distributor buys 500 keys and allocates 80 to a new outlet. After 65 phones are activated, the outlet has 15 keys left. The distributor can plan the next allocation before the weekend rush.',
+    prompt: 'How many outlets do you manage?',
+  },
+  {
+    path: '/retailer',
+    variant: 'shield',
+    name: 'Retailers',
+    title: 'Start each EMI plan at the counter.',
+    intro: 'Help buyers understand their instalments, link the phone to the right schedule and let payment reminders handle routine follow-ups.',
+    summary: 'Enrol eligible Android handsets at checkout in seconds, link verified EMI schedules, and eliminate manual payment follow-ups.',
+    cta: 'Explore retailer workflow',
+    heading: 'A clearer checkout for your customer',
+    steps: [
+      ['Confirm the plan', 'Review the approved amount, due dates and device policy with the buyer. Explain the payment route and where they can get support.'],
+      ['Activate the phone', 'Check Android compatibility, match the device to the approved agreement and use an available key to activate the plan.'],
+      ['Check the payment status', 'See which accounts are current and which need attention. If a customer reports a payment that is still pending, ask the lender to verify it.'],
+    ],
+    example: 'A buyer chooses a phone with six monthly instalments of ₹2,499. Before handing over the phone, the retailer checks the first due date with the buyer and confirms that the plan is active.',
+    prompt: 'How many phones do you sell on EMI each month?',
+  },
+  {
+    path: '/lenders',
+    variant: 'payments',
+    name: 'Lenders & NBFCs',
+    title: 'Connect payment records to device access.',
+    intro: 'Give your recovery team a clear view of upcoming payments, overdue accounts and verified collections across participating retailers.',
+    summary: 'Enforce consistent repayment policies across retail partners, automate timely reminders, and restore access instantly upon settlement.',
+    cta: 'Explore lender controls',
+    heading: 'A payment workflow your team can review',
+    steps: [
+      ['Define the policy', 'Agree on reminder timing, any grace period and the conditions for device restrictions. Make sure the customer receives the terms before activation.'],
+      ['Monitor overdue accounts', 'Track which instalments are outstanding and which devices have a restriction in place. Refer disputed payments to your support team.'],
+      ['Restore access', 'Match the payment to the right loan. Once the lender confirms the amount required by the policy, the system can restore device access.'],
+    ],
+    example: 'A customer pays on the due date but the payment is still awaiting confirmation. The lender checks the reference against its records and updates the account so the device reflects the verified balance.',
+    prompt: 'How does your team currently confirm payments?',
+  },
+]
+
+export const faq = [
+  ['Customers', 'How do I check my next EMI date?', 'Check the repayment schedule in your finance agreement or the latest payment reminder. If the dates differ, confirm the correct date with your lender before paying.'],
+  ['Customers', 'When can my phone be restricted?', 'The terms you agreed to at purchase determine when restrictions can apply. Ask your lender about the due date, any grace period and which functions the policy covers.'],
+  ['Customers', 'I paid my EMI. Why is access still restricted?', 'The lender needs to match your payment to your account. Keep the receipt and contact the lender through its official support channel. Ask them to confirm the payment and the device status.'],
+  ['Customers', 'What happens after my final EMI?', 'Ask your lender to confirm the outstanding balance is zero and that the device has been released from the repayment policy. Keep the closure confirmation with your purchase records.'],
+  ['Partners', 'What is an activation key?', 'A key enables a retailer to enrol a supported phone in a financed device plan. Distributors can purchase keys in bulk and assign them to participating outlets.'],
+  ['Partners', 'Can I activate any Android smartphone?', 'Compatibility depends on the model, Android version and enrolment method. Confirm the supported models with the Payvanta team before offering a plan.'],
+  ['Partners', 'How can I see which shops need more keys?', 'Compare available keys with recent activations for each outlet. A store that activates ten devices a week and has five keys left may need a fresh allocation soon.'],
+  ['Partners', 'How do reminders and restrictions work together?', 'Reminders can go out before and after the due date. Device restrictions depend on the agreed policy and the outstanding balance. Payment verification allows access to be restored.'],
+  ['Partners', 'What can a lending team track?', 'Teams can review active devices, outstanding instalments, payment confirmations and retailer activity. These records help staff decide which cases need a personal follow-up.'],
+]
+
+export const articles = [
+  {
+    slug: 'checkout-checklist',
+    category: 'Retailers',
+    title: 'Five things to check before handing over a financed phone',
+    summary: 'A practical checklist for the last few minutes of a smartphone sale.',
+    sections: [
+      ['1. Match the phone to the agreement', 'Check the model and device identifier against the approved sale. If the buyer changes their choice at the counter, update the agreement through your financing partner before activation.'],
+      ['2. Read the first due date aloud', 'A customer may remember the monthly amount but forget when payments start. Point to the first due date, then show the remaining dates on the schedule.'],
+      ['3. Explain the device policy', 'Describe what happens if a payment is late, including any grace period and the conditions for restoring access. Give the customer a chance to ask questions before enrolment.'],
+      ['4. Confirm the activation', 'Use a key from your store’s allocation. Check the device status and the linked payment schedule before completing the sale.'],
+      ['5. Share the support route', 'Show the buyer how to contact the lender and where to find the authorised payment method. Make sure they leave with a copy of the agreement and the purchase receipt.'],
+    ],
+  },
+  {
+    slug: 'stocking-activation-keys',
+    category: 'Distributors',
+    title: 'How many activation keys does each store need?',
+    summary: 'Use weekly sales and delivery time to plan your next key allocation.',
+    sections: [
+      ['Start with actual activations', 'Take four typical weeks of activations for one outlet. If the store activated 18, 22, 16 and 24 phones, it used 80 keys over four weeks, or 20 per week on average.'],
+      ['Account for the time between allocations', 'If you review balances every two weeks, this store may need around 40 keys until the next review. Ask the retailer whether a promotion or new handset launch could increase demand.'],
+      ['Check the current balance', 'An outlet with 12 unused keys needs another 28 to reach the two-week estimate. Add a reserve based on past sales peaks and how quickly you can top up the balance.'],
+      ['Revisit the estimate', 'At the next review, compare your estimate with actual usage. A new outlet may need more frequent checks until it has a reliable sales history.'],
+    ],
+  },
+  {
+    slug: 'payment-confirmation',
+    category: 'Customers',
+    title: 'What to do when your EMI payment is still pending',
+    summary: 'Find the information your lender needs to trace a recent payment.',
+    sections: [
+      ['Find your receipt', 'Check the payment history in the app or service you used. Save the transaction reference, amount and date. Check whether the payment shows as successful, pending or failed.'],
+      ['Contact your lender', 'Use the support details on your agreement or the lender’s official website. Ask whether the payment has reached the correct account and what happens next.'],
+      ['Check before paying again', 'If the money has left your account, ask the lender and payment provider to check the transaction before making another payment. Keep any support reference they give you.'],
+      ['Confirm the device status', 'After the payment is verified, check whether the lender has updated the plan and restored access under your agreement. If the restriction persists, follow up using your support reference.'],
+    ],
+  },
+]
